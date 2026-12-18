@@ -187,9 +187,7 @@ export function TemplateCreatorCard({
             </p>
             <button
               type='button'
-              onClick={() =>
-                setIsAutoGenerateMinimized((current) => !current)
-              }
+              onClick={() => setIsAutoGenerateMinimized((current) => !current)}
               className='rounded-lg border border-cyan-300 bg-white px-3 py-1 text-xs font-medium text-cyan-800 transition hover:border-cyan-400'>
               {isAutoGenerateMinimized ? 'Show' : 'Minimize'}
             </button>
@@ -218,196 +216,208 @@ export function TemplateCreatorCard({
               </div>
 
               <div className='grid gap-2 sm:grid-cols-2'>
-            <input
-              type='text'
-              value={autoGenerateInput.unit}
-              onChange={(event) =>
-                setAutoGenerateField('unit', event.target.value)
-              }
-              placeholder='Ambulance unit #'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.age}
-              onChange={(event) =>
-                setAutoGenerateField('age', event.target.value)
-              }
-              placeholder='Age'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.chiefComplaint}
-              onChange={(event) =>
-                setAutoGenerateField('chiefComplaint', event.target.value)
-              }
-              placeholder='Chief complaint '
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.origin}
-              onChange={(event) =>
-                setAutoGenerateField('origin', event.target.value)
-              }
-              placeholder='Origin location'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.roomLocationFoundIn}
-              onChange={(event) =>
-                setAutoGenerateField('roomLocationFoundIn', event.target.value)
-              }
-              placeholder='Room/location found in'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.destination}
-              onChange={(event) =>
-                setAutoGenerateField('destination', event.target.value)
-              }
-              placeholder='Destination location'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.destinationRoomDropOffLocation}
-              onChange={(event) =>
-                setAutoGenerateField(
-                  'destinationRoomDropOffLocation',
-                  event.target.value,
-                )
-              }
-              placeholder='Destination room/drop off location'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.gender}
-              onChange={(event) =>
-                setAutoGenerateField('gender', event.target.value)
-              }
-              placeholder='Gender'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.originNurseName}
-              onChange={(event) =>
-                setAutoGenerateField('originNurseName', event.target.value)
-              }
-              placeholder={
-                shouldUseCatOriginPlaceholder
-                  ? 'Origin CAT name'
-                  : 'Origin nurse name'
-              }
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.destinationNurseName}
-              onChange={(event) =>
-                setAutoGenerateField('destinationNurseName', event.target.value)
-              }
-              placeholder='Destination nurse name'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.reasonForTransport}
-              onChange={(event) =>
-                setAutoGenerateField('reasonForTransport', event.target.value)
-              }
-              placeholder='Reason for transport (psych eval)'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.requiresAmbulanceTransport}
-              onChange={(event) =>
-                setAutoGenerateField(
-                  'requiresAmbulanceTransport',
-                  event.target.value,
-                )
-              }
-              placeholder='Requires ambulance due to (bed confined)'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.painScale}
-              onChange={(event) =>
-                setAutoGenerateField('painScale', event.target.value)
-              }
-              placeholder='Pain scale'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.codeStatus}
-              onChange={(event) =>
-                setAutoGenerateField('codeStatus', event.target.value)
-              }
-              placeholder='Code status (DNR or Full Code)'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.aoxStatus}
-              onChange={(event) =>
-                setAutoGenerateField('aoxStatus', event.target.value)
-              }
-              placeholder='AxOx status'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.gcs}
-              onChange={(event) =>
-                setAutoGenerateField('gcs', event.target.value)
-              }
-              placeholder='GCS'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.pmhx}
-              onChange={(event) =>
-                setAutoGenerateField('pmhx', event.target.value)
-              }
-              placeholder='PMHx'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.transferMethod}
-              onChange={(event) =>
-                setAutoGenerateField('transferMethod', event.target.value)
-              }
-              placeholder='Transfer method (drawsheet)'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.allergies}
-              onChange={(event) =>
-                setAutoGenerateField('allergies', event.target.value)
-              }
-              placeholder='Allergies'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
-            <input
-              type='text'
-              value={autoGenerateInput.isolationPrecasutions}
-              onChange={(event) =>
-                setAutoGenerateField('isolationPrecasutions', event.target.value)
-              }
-              placeholder='Iso precautions'
-              className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
-            />
+                <input
+                  type='text'
+                  value={autoGenerateInput.unit}
+                  onChange={(event) =>
+                    setAutoGenerateField('unit', event.target.value)
+                  }
+                  placeholder='Ambulance unit #'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.age}
+                  onChange={(event) =>
+                    setAutoGenerateField('age', event.target.value)
+                  }
+                  placeholder='Age'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.chiefComplaint}
+                  onChange={(event) =>
+                    setAutoGenerateField('chiefComplaint', event.target.value)
+                  }
+                  placeholder='Chief complaint '
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.origin}
+                  onChange={(event) =>
+                    setAutoGenerateField('origin', event.target.value)
+                  }
+                  placeholder='Origin location'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.roomLocationFoundIn}
+                  onChange={(event) =>
+                    setAutoGenerateField(
+                      'roomLocationFoundIn',
+                      event.target.value,
+                    )
+                  }
+                  placeholder='Room/location found in'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.destination}
+                  onChange={(event) =>
+                    setAutoGenerateField('destination', event.target.value)
+                  }
+                  placeholder='Destination location'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.destinationRoomDropOffLocation}
+                  onChange={(event) =>
+                    setAutoGenerateField(
+                      'destinationRoomDropOffLocation',
+                      event.target.value,
+                    )
+                  }
+                  placeholder='Destination room/drop off location'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.gender}
+                  onChange={(event) =>
+                    setAutoGenerateField('gender', event.target.value)
+                  }
+                  placeholder='Gender'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.originNurseName}
+                  onChange={(event) =>
+                    setAutoGenerateField('originNurseName', event.target.value)
+                  }
+                  placeholder={
+                    shouldUseCatOriginPlaceholder
+                      ? 'Origin CAT name'
+                      : 'Origin nurse name'
+                  }
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.destinationNurseName}
+                  onChange={(event) =>
+                    setAutoGenerateField(
+                      'destinationNurseName',
+                      event.target.value,
+                    )
+                  }
+                  placeholder='Destination nurse name'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.reasonForTransport}
+                  onChange={(event) =>
+                    setAutoGenerateField(
+                      'reasonForTransport',
+                      event.target.value,
+                    )
+                  }
+                  placeholder='Reason for transport (psych eval)'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.requiresAmbulanceTransport}
+                  onChange={(event) =>
+                    setAutoGenerateField(
+                      'requiresAmbulanceTransport',
+                      event.target.value,
+                    )
+                  }
+                  placeholder='Requires ambulance due to (bed confined)'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.painScale}
+                  onChange={(event) =>
+                    setAutoGenerateField('painScale', event.target.value)
+                  }
+                  placeholder='Pain scale'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.codeStatus}
+                  onChange={(event) =>
+                    setAutoGenerateField('codeStatus', event.target.value)
+                  }
+                  placeholder='Code status (DNR or Full Code)'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.aoxStatus}
+                  onChange={(event) =>
+                    setAutoGenerateField('aoxStatus', event.target.value)
+                  }
+                  placeholder='AxOx status'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.gcs}
+                  onChange={(event) =>
+                    setAutoGenerateField('gcs', event.target.value)
+                  }
+                  placeholder='GCS'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.pmhx}
+                  onChange={(event) =>
+                    setAutoGenerateField('pmhx', event.target.value)
+                  }
+                  placeholder='PMHx'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.transferMethod}
+                  onChange={(event) =>
+                    setAutoGenerateField('transferMethod', event.target.value)
+                  }
+                  placeholder='Transfer method (drawsheet)'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.allergies}
+                  onChange={(event) =>
+                    setAutoGenerateField('allergies', event.target.value)
+                  }
+                  placeholder='Allergies'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
+                <input
+                  type='text'
+                  value={autoGenerateInput.isolationPrecasutions}
+                  onChange={(event) =>
+                    setAutoGenerateField(
+                      'isolationPrecasutions',
+                      event.target.value,
+                    )
+                  }
+                  placeholder='Iso precautions'
+                  className='w-full rounded-xl border border-slate-300 px-3 py-2 text-sm text-slate-900 outline-none ring-cyan-300 transition focus:ring-2'
+                />
               </div>
               {selectedAutoCallTypes.length === 0 && (
                 <p className='rounded-md border border-amber-200 bg-amber-50 px-2 py-1 text-xs text-amber-800'>
@@ -503,7 +513,7 @@ export function TemplateCreatorCard({
           />
         </div>
 
-        <div className='space-y-2'>
+        {/* <div className='space-y-2'>
           <p className='text-sm font-medium text-slate-700'>Tags</p>
           <div className='flex flex-wrap gap-2'>
             {tags.map((tag) => {
@@ -575,10 +585,10 @@ export function TemplateCreatorCard({
           disabled={isSavingNarrative}
           className='w-full rounded-xl bg-slate-900 px-4 py-2 text-sm font-medium text-white transition hover:bg-slate-800 disabled:cursor-not-allowed disabled:bg-slate-400'>
           {isSavingNarrative ? 'Saving...' : 'Save template'}
-        </button>
+        </button> */}
       </form>
 
-      <form
+      {/* <form
         className={`mt-6 flex flex-col gap-2 sm:flex-row ${isMobileCollapsed ? 'hidden lg:flex' : 'flex'}`}
         onSubmit={(event) => void handleTagSubmit(event)}>
         <input
@@ -594,7 +604,7 @@ export function TemplateCreatorCard({
           className='rounded-xl bg-cyan-700 px-4 py-2 text-sm font-medium text-white transition hover:bg-cyan-600 disabled:cursor-not-allowed disabled:bg-cyan-400'>
           {isSavingTag ? 'Adding...' : 'Add tag'}
         </button>
-      </form>
+      </form> */}
     </article>
   )
 }

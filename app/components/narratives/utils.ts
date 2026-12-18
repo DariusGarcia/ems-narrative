@@ -54,22 +54,18 @@ AxOx[aox], GCS [gcs]. Vitals on scene: WNL for BLS transport. Pain [pain]/10. Is
 
 Patient transferred to the gurney via [transfer method] EMTx2 without incident. Placed in semifowlers to maintain airway patency. [restraint block]Vitals monitored en route and remained stable.
 
-Patient transported to [destination]. Upon arrival, patient was transferred to bed via [transfer method] EMTx2 without incident. Report, transfer packet, and patient's belongings were handed off to RN [handoff nurse]. Gurney and equipment were decontaminated and prepared for the next call.
+Patient transported to [destination]. Upon arrival, patient was transferred to [destination location] via [transfer method] EMTx2 without incident. Report, transfer packet, and patient's belongings were handed off to RN [handoff nurse]. Gurney and equipment were decontaminated and prepared for the next call.
 
 All times approximate.`
 
 const PSYCH_RESTRAINT_BLOCK =
   'Restraints applied due to psych hold. PMSCs were assessed immediately before applying restraints, within five minutes after application, and every 15 during transport, remaining intact throughout. A final PMSC check was performed immediately after removing the restraints. '
 
-const ER_IFT_TEMPLATE = `Unit [unit] AOS at [origin] to find a [age] y/o [gender] admitted for [CC]. Patient found in semifowlers in [location]. Report received from RN [nurse]. Patient is being transported to [destination] for [reason].
+const ER_IFT_TEMPLATE = `Unit [unit] AOS at [origin] to find a [age] y/o [gender]. Chief complaint of [CC]. Patient found in semifowlers in [location]. Report received from RN [nurse]. Patient is being transported to [destination] for [reason]. Patient requires ambulance transportation due to [medical necessity]. 
 
-Patient transported by ambulance due to [medical necessity]. AxOx[aox], GCS [gcs]. Isolation status: [isolation precautions]. Code status: [code status]. PMHx of [pmhx]. Allergies: [allergies].
-
-Upon initial patient contact, patient was assessed and initial vitals obtained. Chief complaint of [CC]. Pain [pain]/10. Vitals monitored and remained stable for BLS transport.
+Upon initial patient contact, patient was assessed and initial vitals obtained. AxOx[aox], GCS [gcs]. Isolation status: [isolation precautions]. Code status: [code status]. PMHx of [pmhx]. Allergies: [allergies]. Pain [pain]/10. Vitals monitored and remained stable for BLS transport.
 
 Patient transferred to the gurney via [transfer method] EMTx2 without incident. Patient placed in semifowlers with side rails up and safety straps secured. All vitals remained stable during transport.
-
-No medications administered during transport.
 
 Patient loaded into ambulance without incident. Patient closely monitored en route and arrived at destination with no significant change in status.
 

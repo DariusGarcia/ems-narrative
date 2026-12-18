@@ -18,7 +18,7 @@ export default function Home() {
 
   return (
     <main className='mx-auto flex min-h-screen w-full max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6 lg:px-8'>
-      <header className='rounded-2xl bg-linear-to-r from-slate-900 via-slate-800 to-cyan-900 p-6 text-white shadow-xl'>
+      {/* <header className='rounded-2xl bg-linear-to-r from-slate-900 via-slate-800 to-cyan-900 p-6 text-white shadow-xl'>
         <p className='text-xs tracking-[0.2em] text-cyan-200'>EMS WORKFLOW</p>
         <h1 className='mt-2 text-2xl font-semibold sm:text-3xl'>
           Narrative Template Library
@@ -27,9 +27,9 @@ export default function Home() {
           Build reusable templates for your electronic patient care reports,
           then filter quickly with tags while writing chart narratives.
         </p>
-      </header>
+      </header> */}
 
-      <AuthPanel
+      {/* <AuthPanel
         sessionUser={model.sessionUser}
         templateView={model.templateView}
         setTemplateView={model.setTemplateView}
@@ -42,9 +42,9 @@ export default function Home() {
         setAuthPassword={model.setAuthPassword}
         isSubmittingAuth={model.isSubmittingAuth}
         handleAuthSubmit={model.handleAuthSubmit}
-      />
+      /> */}
 
-      {(model.errorMessage || model.statusMessage) && (
+      {/* {(model.errorMessage || model.statusMessage) && (
         <section
           className={`rounded-2xl px-4 py-3 text-sm shadow-sm ${
             model.errorMessage
@@ -53,7 +53,7 @@ export default function Home() {
           }`}>
           {model.errorMessage ?? model.statusMessage}
         </section>
-      )}
+      )} */}
 
       {model.favoriteSignInPrompt.visible && (
         <div
@@ -141,7 +141,7 @@ export default function Home() {
           handleTagSubmit={model.handleTagSubmit}
         />
 
-        <TemplateLibrary
+        {/* <TemplateLibrary
           tags={model.tags}
           narratives={model.narratives}
           filteredNarratives={model.filteredNarratives}
@@ -170,7 +170,7 @@ export default function Home() {
           handleNarrativeDelete={model.handleNarrativeDelete}
           toggleEditingCardTag={model.toggleEditingCardTag}
           handleInlineNarrativeSave={model.handleInlineNarrativeSave}
-        />
+        /> */}
       </section>
     </main>
   )
